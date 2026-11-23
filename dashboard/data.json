@@ -1,2080 +1,2055 @@
 {
   "kpis": {
-    "total_listings": 34725,
-    "total_gmv": 319319118.73,
-    "overall_median": 2028.78,
-    "sell_through_pct": 38.1,
-    "auction_pct": 4.3
+    "total_listings": 35798,
+    "total_gmv": 325022322.23,
+    "overall_median": 2016.69,
+    "sell_through_pct": 37.9,
+    "auction_pct": 4.5
   },
   "cat_stats": [
     {
       "category": "cameras",
       "category_display": "Cameras & Lenses",
-      "listings": 3466,
-      "median_price": 4772.6,
-      "avg_price": 5024.96,
-      "min_price": 184.3,
-      "max_price": 23865.65,
-      "sold_count": 1323,
-      "avg_shipping": 9.28,
-      "sell_through": 38.2
+      "listings": 3574,
+      "median_price": 4782.08,
+      "avg_price": 5026.03,
+      "min_price": 176.35,
+      "max_price": 25531.54,
+      "sold_count": 1375,
+      "avg_shipping": 9.38,
+      "sell_through": 38.5
     },
     {
       "category": "collectibles",
       "category_display": "Collectibles",
-      "listings": 3462,
-      "median_price": 5348.12,
-      "avg_price": 6067.62,
+      "listings": 3511,
+      "median_price": 5323.52,
+      "avg_price": 6041.42,
       "min_price": 1.0,
-      "max_price": 31203.22,
-      "sold_count": 1348,
-      "avg_shipping": 7.65,
-      "sell_through": 38.9
+      "max_price": 36093.69,
+      "sold_count": 1363,
+      "avg_shipping": 7.76,
+      "sell_through": 38.8
     },
     {
       "category": "electronics",
       "category_display": "Electronics",
-      "listings": 3379,
-      "median_price": 1099.75,
-      "avg_price": 1160.94,
-      "min_price": 73.18,
-      "max_price": 6391.73,
-      "sold_count": 1270,
-      "avg_shipping": 7.86,
-      "sell_through": 37.6
+      "listings": 3555,
+      "median_price": 1112.85,
+      "avg_price": 1172.12,
+      "min_price": 66.64,
+      "max_price": 6422.25,
+      "sold_count": 1397,
+      "avg_shipping": 7.72,
+      "sell_through": 39.3
     },
     {
       "category": "furniture",
       "category_display": "Furniture",
-      "listings": 3442,
-      "median_price": 3735.83,
-      "avg_price": 4094.52,
-      "min_price": 29.4,
-      "max_price": 21469.38,
-      "sold_count": 1311,
-      "avg_shipping": 46.49,
-      "sell_through": 38.1
+      "listings": 3692,
+      "median_price": 3739.53,
+      "avg_price": 4047.28,
+      "min_price": 35.6,
+      "max_price": 23320.64,
+      "sold_count": 1400,
+      "avg_shipping": 47.34,
+      "sell_through": 37.9
     },
     {
       "category": "handbags",
       "category_display": "Handbags",
-      "listings": 3480,
-      "median_price": 23197.18,
-      "avg_price": 24097.49,
-      "min_price": 327.38,
-      "max_price": 129223.04,
-      "sold_count": 1307,
-      "avg_shipping": 9.49,
-      "sell_through": 37.6
-    },
-    {
-      "category": "sneakers",
-      "category_display": "Sneakers",
-      "listings": 3519,
-      "median_price": 377.53,
-      "avg_price": 406.82,
-      "min_price": 43.9,
-      "max_price": 2035.34,
-      "sold_count": 1381,
-      "avg_shipping": 9.34,
-      "sell_through": 39.2
-    },
-    {
-      "category": "trading_cards",
-      "category_display": "Trading Cards",
-      "listings": 3545,
-      "median_price": 2197.03,
-      "avg_price": 2620.84,
-      "min_price": 1.0,
-      "max_price": 13884.5,
-      "sold_count": 1314,
+      "listings": 3583,
+      "median_price": 22834.27,
+      "avg_price": 24154.68,
+      "min_price": 342.77,
+      "max_price": 145623.53,
+      "sold_count": 1331,
       "avg_shipping": 9.44,
       "sell_through": 37.1
     },
     {
+      "category": "sneakers",
+      "category_display": "Sneakers",
+      "listings": 3614,
+      "median_price": 368.27,
+      "avg_price": 396.51,
+      "min_price": 52.37,
+      "max_price": 1974.59,
+      "sold_count": 1379,
+      "avg_shipping": 9.32,
+      "sell_through": 38.2
+    },
+    {
+      "category": "trading_cards",
+      "category_display": "Trading Cards",
+      "listings": 3586,
+      "median_price": 2269.77,
+      "avg_price": 2647.87,
+      "min_price": 1.0,
+      "max_price": 14910.75,
+      "sold_count": 1313,
+      "avg_shipping": 9.5,
+      "sell_through": 36.6
+    },
+    {
       "category": "video_games",
       "category_display": "Video Games",
-      "listings": 3438,
-      "median_price": 850.69,
-      "avg_price": 919.41,
-      "min_price": 8.93,
-      "max_price": 5736.96,
-      "sold_count": 1323,
-      "avg_shipping": 9.42,
-      "sell_through": 38.5
+      "listings": 3608,
+      "median_price": 880.38,
+      "avg_price": 954.17,
+      "min_price": 13.75,
+      "max_price": 5502.15,
+      "sold_count": 1397,
+      "avg_shipping": 9.43,
+      "sell_through": 38.7
     },
     {
       "category": "vintage_clothing",
       "category_display": "Vintage Clothing",
-      "listings": 3459,
-      "median_price": 543.04,
-      "avg_price": 605.15,
-      "min_price": 1.0,
-      "max_price": 3510.63,
-      "sold_count": 1320,
-      "avg_shipping": 7.16,
-      "sell_through": 38.2
+      "listings": 3517,
+      "median_price": 548.16,
+      "avg_price": 611.71,
+      "min_price": 7.56,
+      "max_price": 3099.33,
+      "sold_count": 1312,
+      "avg_shipping": 7.2,
+      "sell_through": 37.3
     },
     {
       "category": "watches",
       "category_display": "Watches",
-      "listings": 3535,
-      "median_price": 43578.46,
-      "avg_price": 46122.89,
-      "min_price": 235.81,
-      "max_price": 258230.83,
-      "sold_count": 1321,
-      "avg_shipping": 9.19,
-      "sell_through": 37.4
+      "listings": 3558,
+      "median_price": 44184.54,
+      "avg_price": 46000.54,
+      "min_price": 210.74,
+      "max_price": 257177.43,
+      "sold_count": 1292,
+      "avg_shipping": 9.51,
+      "sell_through": 36.3
     }
   ],
   "src_stats": [
     {
       "source": "amazon",
       "source_display": "Amazon",
-      "listings": 4950,
-      "median_price": 1702.81,
-      "avg_fee": 1073.47,
-      "sold_count": 1891,
-      "sell_through": 38.2
+      "listings": 5054,
+      "median_price": 1735.44,
+      "avg_fee": 1055.01,
+      "sold_count": 1972,
+      "sell_through": 39.0
     },
     {
       "source": "ebay",
       "source_display": "eBay",
-      "listings": 6068,
-      "median_price": 1938.99,
-      "avg_fee": 821.53,
-      "sold_count": 2329,
-      "sell_through": 38.4
+      "listings": 6392,
+      "median_price": 1935.69,
+      "avg_fee": 829.07,
+      "sold_count": 2431,
+      "sell_through": 38.0
     },
     {
       "source": "facebook_marketplace",
       "source_display": "Facebook Marketplace",
-      "listings": 5923,
-      "median_price": 1559.25,
-      "avg_fee": 278.99,
-      "sold_count": 2228,
-      "sell_through": 37.6
+      "listings": 6124,
+      "median_price": 1578.05,
+      "avg_fee": 261.15,
+      "sold_count": 2337,
+      "sell_through": 38.2
     },
     {
       "source": "goat",
       "source_display": "GOAT",
-      "listings": 5192,
-      "median_price": 3480.07,
-      "avg_fee": 1555.47,
-      "sold_count": 1960,
-      "sell_through": 37.8
+      "listings": 5434,
+      "median_price": 3382.68,
+      "avg_fee": 1523.63,
+      "sold_count": 2045,
+      "sell_through": 37.6
     },
     {
       "source": "mercari",
       "source_display": "Mercari",
-      "listings": 6838,
-      "median_price": 1993.14,
-      "avg_fee": 738.63,
-      "sold_count": 2633,
-      "sell_through": 38.5
+      "listings": 7004,
+      "median_price": 1989.41,
+      "avg_fee": 707.27,
+      "sold_count": 2652,
+      "sell_through": 37.9
     },
     {
       "source": "stockx",
       "source_display": "StockX",
-      "listings": 5754,
-      "median_price": 2991.92,
-      "avg_fee": 1311.5,
-      "sold_count": 2177,
-      "sell_through": 37.8
+      "listings": 5790,
+      "median_price": 3127.93,
+      "avg_fee": 1354.39,
+      "sold_count": 2122,
+      "sell_through": 36.6
     }
   ],
   "heat": [
     {
       "source": "Amazon",
       "category": "Cameras & Lenses",
-      "median_price": 4953.7
+      "median_price": 5001.32
     },
     {
       "source": "Amazon",
       "category": "Collectibles",
-      "median_price": 5314.86
+      "median_price": 5411.96
     },
     {
       "source": "Amazon",
       "category": "Electronics",
-      "median_price": 1169.15
+      "median_price": 1205.66
     },
     {
       "source": "Amazon",
       "category": "Furniture",
-      "median_price": 4312.39
+      "median_price": 4134.57
     },
     {
       "source": "Amazon",
       "category": "Handbags",
-      "median_price": 22652.91
+      "median_price": 23713.69
     },
     {
       "source": "Amazon",
       "category": "Sneakers",
-      "median_price": 399.2
+      "median_price": 387.66
     },
     {
       "source": "Amazon",
       "category": "Trading Cards",
-      "median_price": 2184.33
+      "median_price": 2588.0
     },
     {
       "source": "Amazon",
       "category": "Video Games",
-      "median_price": 907.24
+      "median_price": 957.27
     },
     {
       "source": "Amazon",
       "category": "Vintage Clothing",
-      "median_price": 589.2
+      "median_price": 616.25
     },
     {
       "source": "Amazon",
       "category": "Watches",
-      "median_price": 43500.21
+      "median_price": 44790.09
     },
     {
       "source": "eBay",
       "category": "Cameras & Lenses",
-      "median_price": 4945.56
+      "median_price": 4604.06
     },
     {
       "source": "eBay",
       "category": "Collectibles",
-      "median_price": 5534.89
+      "median_price": 5764.91
     },
     {
       "source": "eBay",
       "category": "Electronics",
-      "median_price": 1148.06
+      "median_price": 1128.25
     },
     {
       "source": "eBay",
       "category": "Furniture",
-      "median_price": 3623.73
+      "median_price": 4121.59
     },
     {
       "source": "eBay",
       "category": "Handbags",
-      "median_price": 21534.76
+      "median_price": 22304.74
     },
     {
       "source": "eBay",
       "category": "Sneakers",
-      "median_price": 358.14
+      "median_price": 343.6
     },
     {
       "source": "eBay",
       "category": "Trading Cards",
-      "median_price": 2173.41
+      "median_price": 2200.33
     },
     {
       "source": "eBay",
       "category": "Video Games",
-      "median_price": 873.83
+      "median_price": 846.65
     },
     {
       "source": "eBay",
       "category": "Vintage Clothing",
-      "median_price": 542.62
+      "median_price": 564.72
     },
     {
       "source": "eBay",
       "category": "Watches",
-      "median_price": 44333.01
+      "median_price": 44192.62
     },
     {
       "source": "Facebook Marketplace",
       "category": "Cameras & Lenses",
-      "median_price": 3657.78
+      "median_price": 4475.16
     },
     {
       "source": "Facebook Marketplace",
       "category": "Collectibles",
-      "median_price": 4930.07
+      "median_price": 4660.74
     },
     {
       "source": "Facebook Marketplace",
       "category": "Electronics",
-      "median_price": 928.86
+      "median_price": 977.2
     },
     {
       "source": "Facebook Marketplace",
       "category": "Furniture",
-      "median_price": 3270.55
+      "median_price": 3311.87
     },
     {
       "source": "Facebook Marketplace",
       "category": "Handbags",
-      "median_price": 21631.23
+      "median_price": 18737.95
     },
     {
       "source": "Facebook Marketplace",
       "category": "Sneakers",
-      "median_price": 314.59
+      "median_price": 288.74
     },
     {
       "source": "Facebook Marketplace",
       "category": "Trading Cards",
-      "median_price": 2064.63
+      "median_price": 1791.15
     },
     {
       "source": "Facebook Marketplace",
       "category": "Video Games",
-      "median_price": 664.81
+      "median_price": 710.65
     },
     {
       "source": "Facebook Marketplace",
       "category": "Vintage Clothing",
-      "median_price": 482.81
+      "median_price": 483.8
     },
     {
       "source": "Facebook Marketplace",
       "category": "Watches",
-      "median_price": 34389.17
+      "median_price": 36062.24
     },
     {
       "source": "GOAT",
       "category": "Cameras & Lenses",
-      "median_price": 4945.77
+      "median_price": 5329.93
     },
     {
       "source": "GOAT",
       "category": "Collectibles",
-      "median_price": 5904.45
+      "median_price": 6262.1
     },
     {
       "source": "GOAT",
       "category": "Electronics",
-      "median_price": 1316.64
+      "median_price": 1182.68
     },
     {
       "source": "GOAT",
       "category": "Furniture",
-      "median_price": 4449.66
+      "median_price": 4049.44
     },
     {
       "source": "GOAT",
       "category": "Handbags",
-      "median_price": 25401.61
+      "median_price": 23655.21
     },
     {
       "source": "GOAT",
       "category": "Sneakers",
-      "median_price": 378.97
+      "median_price": 393.74
     },
     {
       "source": "GOAT",
       "category": "Trading Cards",
-      "median_price": 2291.92
+      "median_price": 2317.6
     },
     {
       "source": "GOAT",
       "category": "Video Games",
-      "median_price": 898.34
+      "median_price": 1015.22
     },
     {
       "source": "GOAT",
       "category": "Vintage Clothing",
-      "median_price": 623.59
+      "median_price": 586.36
     },
     {
       "source": "GOAT",
       "category": "Watches",
-      "median_price": 45320.44
+      "median_price": 45945.83
     },
     {
       "source": "Mercari",
       "category": "Cameras & Lenses",
-      "median_price": 4522.87
+      "median_price": 4581.16
     },
     {
       "source": "Mercari",
       "category": "Collectibles",
-      "median_price": 5345.44
+      "median_price": 5141.45
     },
     {
       "source": "Mercari",
       "category": "Electronics",
-      "median_price": 1036.2
+      "median_price": 1101.18
     },
     {
       "source": "Mercari",
       "category": "Furniture",
-      "median_price": 3564.43
+      "median_price": 3667.78
     },
     {
       "source": "Mercari",
       "category": "Handbags",
-      "median_price": 22301.81
+      "median_price": 21119.78
     },
     {
       "source": "Mercari",
       "category": "Sneakers",
-      "median_price": 335.88
+      "median_price": 302.91
     },
     {
       "source": "Mercari",
       "category": "Trading Cards",
-      "median_price": 2168.1
+      "median_price": 2105.3
     },
     {
       "source": "Mercari",
       "category": "Video Games",
-      "median_price": 819.93
+      "median_price": 823.09
     },
     {
       "source": "Mercari",
       "category": "Vintage Clothing",
-      "median_price": 570.04
+      "median_price": 553.07
     },
     {
       "source": "Mercari",
       "category": "Watches",
-      "median_price": 40363.57
+      "median_price": 38276.22
     },
     {
       "source": "StockX",
       "category": "Cameras & Lenses",
-      "median_price": 5494.59
+      "median_price": 5336.65
     },
     {
       "source": "StockX",
       "category": "Collectibles",
-      "median_price": 6034.19
+      "median_price": 6787.22
     },
     {
       "source": "StockX",
       "category": "Electronics",
-      "median_price": 1242.57
+      "median_price": 1255.72
     },
     {
       "source": "StockX",
       "category": "Furniture",
-      "median_price": 4785.9
+      "median_price": 4318.51
     },
     {
       "source": "StockX",
       "category": "Handbags",
-      "median_price": 23453.38
+      "median_price": 25484.72
     },
     {
       "source": "StockX",
       "category": "Sneakers",
-      "median_price": 408.83
+      "median_price": 398.75
     },
     {
       "source": "StockX",
       "category": "Trading Cards",
-      "median_price": 2299.73
+      "median_price": 2541.88
     },
     {
       "source": "StockX",
       "category": "Video Games",
-      "median_price": 975.87
+      "median_price": 968.0
     },
     {
       "source": "StockX",
       "category": "Vintage Clothing",
-      "median_price": 592.93
+      "median_price": 629.64
     },
     {
       "source": "StockX",
       "category": "Watches",
-      "median_price": 46920.05
+      "median_price": 48026.42
     }
   ],
   "monthly": [
     {
       "month": "2026-08",
       "category": "Cameras & Lenses",
-      "median_price": 4676.55
+      "median_price": 4934.43
     },
     {
       "month": "2026-08",
       "category": "Collectibles",
-      "median_price": 5180.59
+      "median_price": 5182.1
     },
     {
       "month": "2026-08",
       "category": "Electronics",
-      "median_price": 1145.38
+      "median_price": 1154.27
     },
     {
       "month": "2026-08",
       "category": "Furniture",
-      "median_price": 3968.57
+      "median_price": 3920.96
     },
     {
       "month": "2026-08",
       "category": "Handbags",
-      "median_price": 24226.97
+      "median_price": 21914.79
     },
     {
       "month": "2026-08",
       "category": "Sneakers",
-      "median_price": 372.85
+      "median_price": 356.21
     },
     {
       "month": "2026-08",
       "category": "Trading Cards",
-      "median_price": 2159.17
+      "median_price": 2310.43
     },
     {
       "month": "2026-08",
       "category": "Video Games",
-      "median_price": 903.09
+      "median_price": 827.73
     },
     {
       "month": "2026-08",
       "category": "Vintage Clothing",
-      "median_price": 507.77
+      "median_price": 575.31
     },
     {
       "month": "2026-08",
       "category": "Watches",
-      "median_price": 42574.88
+      "median_price": 40122.22
     },
     {
       "month": "2026-09",
       "category": "Cameras & Lenses",
-      "median_price": 4709.05
+      "median_price": 4890.1
     },
     {
       "month": "2026-09",
       "category": "Collectibles",
-      "median_price": 5289.59
+      "median_price": 5497.48
     },
     {
       "month": "2026-09",
       "category": "Electronics",
-      "median_price": 1122.67
+      "median_price": 1152.61
     },
     {
       "month": "2026-09",
       "category": "Furniture",
-      "median_price": 3864.28
+      "median_price": 3637.16
     },
     {
       "month": "2026-09",
       "category": "Handbags",
-      "median_price": 23958.05
+      "median_price": 22798.68
     },
     {
       "month": "2026-09",
       "category": "Sneakers",
-      "median_price": 381.39
+      "median_price": 385.95
     },
     {
       "month": "2026-09",
       "category": "Trading Cards",
-      "median_price": 2158.61
+      "median_price": 2298.18
     },
     {
       "month": "2026-09",
       "category": "Video Games",
-      "median_price": 867.19
+      "median_price": 899.71
     },
     {
       "month": "2026-09",
       "category": "Vintage Clothing",
-      "median_price": 565.21
+      "median_price": 538.2
     },
     {
       "month": "2026-09",
       "category": "Watches",
-      "median_price": 44485.52
+      "median_price": 45317.56
     },
     {
       "month": "2026-10",
       "category": "Cameras & Lenses",
-      "median_price": 4821.73
+      "median_price": 4840.48
     },
     {
       "month": "2026-10",
       "category": "Collectibles",
-      "median_price": 5497.82
+      "median_price": 5110.3
     },
     {
       "month": "2026-10",
       "category": "Electronics",
-      "median_price": 1061.83
+      "median_price": 1132.28
     },
     {
       "month": "2026-10",
       "category": "Furniture",
-      "median_price": 3566.85
+      "median_price": 3726.35
     },
     {
       "month": "2026-10",
       "category": "Handbags",
-      "median_price": 22098.9
+      "median_price": 23095.13
     },
     {
       "month": "2026-10",
       "category": "Sneakers",
-      "median_price": 375.25
+      "median_price": 368.56
     },
     {
       "month": "2026-10",
       "category": "Trading Cards",
-      "median_price": 2263.36
+      "median_price": 2226.01
     },
     {
       "month": "2026-10",
       "category": "Video Games",
-      "median_price": 815.43
+      "median_price": 854.99
     },
     {
       "month": "2026-10",
       "category": "Vintage Clothing",
-      "median_price": 529.0
+      "median_price": 550.49
     },
     {
       "month": "2026-10",
       "category": "Watches",
-      "median_price": 44303.32
+      "median_price": 42799.42
     },
     {
       "month": "2026-11",
       "category": "Cameras & Lenses",
-      "median_price": 4949.08
+      "median_price": 4529.32
     },
     {
       "month": "2026-11",
       "category": "Collectibles",
-      "median_price": 5406.84
+      "median_price": 5497.01
     },
     {
       "month": "2026-11",
       "category": "Electronics",
-      "median_price": 1033.37
+      "median_price": 1011.5
     },
     {
       "month": "2026-11",
       "category": "Furniture",
-      "median_price": 3631.88
+      "median_price": 3869.68
     },
     {
       "month": "2026-11",
       "category": "Handbags",
-      "median_price": 22513.42
+      "median_price": 22777.31
     },
     {
       "month": "2026-11",
       "category": "Sneakers",
-      "median_price": 378.22
+      "median_price": 350.55
     },
     {
       "month": "2026-11",
       "category": "Trading Cards",
-      "median_price": 2208.15
+      "median_price": 2267.89
     },
     {
       "month": "2026-11",
       "category": "Video Games",
-      "median_price": 848.97
+      "median_price": 900.92
     },
     {
       "month": "2026-11",
       "category": "Vintage Clothing",
-      "median_price": 565.44
+      "median_price": 550.14
     },
     {
       "month": "2026-11",
       "category": "Watches",
-      "median_price": 42562.48
+      "median_price": 45079.6
     },
     {
       "month": "2026-12",
       "category": "Cameras & Lenses",
-      "median_price": 9034.54
+      "median_price": 10246.96
     },
     {
       "month": "2026-12",
       "category": "Collectibles",
-      "median_price": 1916.82
+      "median_price": 9097.43
     },
     {
       "month": "2026-12",
       "category": "Electronics",
-      "median_price": 1340.23
+      "median_price": 1077.72
     },
     {
       "month": "2026-12",
-      "category": "Sneakers",
-      "median_price": 363.59
+      "category": "Handbags",
+      "median_price": 27955.06
     },
     {
       "month": "2026-12",
       "category": "Trading Cards",
-      "median_price": 2762.41
+      "median_price": 4666.92
+    },
+    {
+      "month": "2026-12",
+      "category": "Video Games",
+      "median_price": 967.24
+    },
+    {
+      "month": "2026-12",
+      "category": "Vintage Clothing",
+      "median_price": 424.5
     },
     {
       "month": "2026-12",
       "category": "Watches",
-      "median_price": 11553.23
+      "median_price": 6120.12
     }
   ],
   "top_brands": [
     {
       "category_display": "Cameras & Lenses",
-      "brand": "Hasselblad",
-      "count": 467,
-      "median_price": 5290.42
+      "brand": "Fujifilm",
+      "count": 512,
+      "median_price": 5043.65
     },
     {
       "category_display": "Cameras & Lenses",
       "brand": "Canon",
-      "count": 484,
-      "median_price": 5018.18
+      "count": 515,
+      "median_price": 4958.7
     },
     {
       "category_display": "Cameras & Lenses",
-      "brand": "Sony",
-      "count": 485,
-      "median_price": 4957.1
+      "brand": "Hasselblad",
+      "count": 507,
+      "median_price": 4868.59
     },
     {
       "category_display": "Cameras & Lenses",
       "brand": "Nikon",
-      "count": 510,
-      "median_price": 4787.12
+      "count": 513,
+      "median_price": 4764.42
     },
     {
       "category_display": "Cameras & Lenses",
-      "brand": "Olympus",
-      "count": 517,
-      "median_price": 4637.9
-    },
-    {
-      "category_display": "Collectibles",
-      "brand": "LEGO",
-      "count": 560,
-      "median_price": 5485.92
+      "brand": "Sony",
+      "count": 509,
+      "median_price": 4737.53
     },
     {
       "category_display": "Collectibles",
       "brand": "Medicom Toy",
-      "count": 603,
-      "median_price": 5454.09
+      "count": 610,
+      "median_price": 5697.39
+    },
+    {
+      "category_display": "Collectibles",
+      "brand": "LEGO",
+      "count": 593,
+      "median_price": 5561.58
     },
     {
       "category_display": "Collectibles",
       "brand": "KAWS",
-      "count": 583,
-      "median_price": 5433.83
+      "count": 571,
+      "median_price": 5456.49
     },
     {
       "category_display": "Collectibles",
       "brand": "Funko Pop",
-      "count": 581,
-      "median_price": 5289.62
+      "count": 554,
+      "median_price": 5222.68
     },
     {
       "category_display": "Collectibles",
       "brand": "Bearbrick",
-      "count": 551,
-      "median_price": 5176.54
+      "count": 584,
+      "median_price": 5154.11
+    },
+    {
+      "category_display": "Electronics",
+      "brand": "Bose",
+      "count": 412,
+      "median_price": 1150.52
     },
     {
       "category_display": "Electronics",
       "brand": "Apple",
-      "count": 425,
-      "median_price": 1127.54
+      "count": 420,
+      "median_price": 1134.36
     },
     {
       "category_display": "Electronics",
-      "brand": "Dyson",
-      "count": 465,
-      "median_price": 1120.44
+      "brand": "Sony",
+      "count": 441,
+      "median_price": 1133.27
     },
     {
       "category_display": "Electronics",
-      "brand": "Meta",
-      "count": 410,
-      "median_price": 1118.49
-    },
-    {
-      "category_display": "Electronics",
-      "brand": "Samsung",
-      "count": 408,
-      "median_price": 1115.01
+      "brand": "Dell",
+      "count": 455,
+      "median_price": 1117.37
     },
     {
       "category_display": "Electronics",
       "brand": "LG",
-      "count": 437,
-      "median_price": 1110.9
+      "count": 450,
+      "median_price": 1113.12
     },
     {
       "category_display": "Furniture",
-      "brand": "Knoll",
-      "count": 486,
-      "median_price": 3910.68
-    },
-    {
-      "category_display": "Furniture",
-      "brand": "West Elm",
-      "count": 483,
-      "median_price": 3881.63
-    },
-    {
-      "category_display": "Furniture",
-      "brand": "Herman Miller",
-      "count": 472,
-      "median_price": 3785.39
+      "brand": "CB2",
+      "count": 564,
+      "median_price": 3884.55
     },
     {
       "category_display": "Furniture",
       "brand": "Eames",
-      "count": 489,
-      "median_price": 3732.99
+      "count": 510,
+      "median_price": 3883.51
     },
     {
       "category_display": "Furniture",
       "brand": "IKEA",
-      "count": 498,
-      "median_price": 3655.98
+      "count": 523,
+      "median_price": 3853.83
+    },
+    {
+      "category_display": "Furniture",
+      "brand": "Herman Miller",
+      "count": 521,
+      "median_price": 3821.0
+    },
+    {
+      "category_display": "Furniture",
+      "brand": "Restoration Hardware",
+      "count": 528,
+      "median_price": 3818.96
     },
     {
       "category_display": "Handbags",
-      "brand": "Chanel",
-      "count": 503,
-      "median_price": 24678.54
-    },
-    {
-      "category_display": "Handbags",
-      "brand": "Gucci",
-      "count": 482,
-      "median_price": 24521.97
-    },
-    {
-      "category_display": "Handbags",
-      "brand": "Celine",
-      "count": 484,
-      "median_price": 23577.58
+      "brand": "Prada",
+      "count": 501,
+      "median_price": 24789.16
     },
     {
       "category_display": "Handbags",
       "brand": "Louis Vuitton",
-      "count": 512,
-      "median_price": 22549.57
+      "count": 490,
+      "median_price": 22925.49
     },
     {
       "category_display": "Handbags",
-      "brand": "Bottega Veneta",
-      "count": 482,
-      "median_price": 22513.79
+      "brand": "Herm\u00e8s",
+      "count": 511,
+      "median_price": 22657.58
     },
     {
-      "category_display": "Sneakers",
-      "brand": "Asics",
-      "count": 469,
-      "median_price": 401.01
+      "category_display": "Handbags",
+      "brand": "Celine",
+      "count": 519,
+      "median_price": 22630.55
     },
     {
-      "category_display": "Sneakers",
-      "brand": "New Balance",
-      "count": 418,
-      "median_price": 390.03
-    },
-    {
-      "category_display": "Sneakers",
-      "brand": "Nike",
-      "count": 450,
-      "median_price": 387.81
+      "category_display": "Handbags",
+      "brand": "Gucci",
+      "count": 530,
+      "median_price": 22573.61
     },
     {
       "category_display": "Sneakers",
       "brand": "Yeezy",
-      "count": 416,
-      "median_price": 377.27
+      "count": 437,
+      "median_price": 381.42
+    },
+    {
+      "category_display": "Sneakers",
+      "brand": "New Balance Collab",
+      "count": 497,
+      "median_price": 378.79
+    },
+    {
+      "category_display": "Sneakers",
+      "brand": "Nike",
+      "count": 439,
+      "median_price": 376.41
     },
     {
       "category_display": "Sneakers",
       "brand": "Adidas",
-      "count": 454,
-      "median_price": 375.87
+      "count": 451,
+      "median_price": 371.58
+    },
+    {
+      "category_display": "Sneakers",
+      "brand": "New Balance",
+      "count": 456,
+      "median_price": 366.76
     },
     {
       "category_display": "Trading Cards",
-      "brand": "One Piece",
-      "count": 588,
-      "median_price": 2382.14
-    },
-    {
-      "category_display": "Trading Cards",
-      "brand": "Dragon Ball Z",
-      "count": 581,
-      "median_price": 2306.79
-    },
-    {
-      "category_display": "Trading Cards",
-      "brand": "Magic: The Gathering",
-      "count": 602,
-      "median_price": 2277.32
+      "brand": "NBA Topps",
+      "count": 611,
+      "median_price": 2480.99
     },
     {
       "category_display": "Trading Cards",
       "brand": "Pokemon",
-      "count": 573,
-      "median_price": 2098.1
+      "count": 585,
+      "median_price": 2391.11
     },
     {
       "category_display": "Trading Cards",
       "brand": "NFL Panini",
-      "count": 607,
-      "median_price": 2095.29
+      "count": 603,
+      "median_price": 2216.83
     },
     {
-      "category_display": "Video Games",
-      "brand": "Atari",
-      "count": 574,
-      "median_price": 897.36
+      "category_display": "Trading Cards",
+      "brand": "Dragon Ball Z",
+      "count": 615,
+      "median_price": 2173.37
     },
     {
-      "category_display": "Video Games",
-      "brand": "Nintendo",
-      "count": 607,
-      "median_price": 873.4
-    },
-    {
-      "category_display": "Video Games",
-      "brand": "Microsoft",
-      "count": 576,
-      "median_price": 849.12
+      "category_display": "Trading Cards",
+      "brand": "Magic: The Gathering",
+      "count": 577,
+      "median_price": 2148.95
     },
     {
       "category_display": "Video Games",
       "brand": "Sega",
-      "count": 547,
-      "median_price": 834.02
+      "count": 575,
+      "median_price": 928.76
+    },
+    {
+      "category_display": "Video Games",
+      "brand": "Atari",
+      "count": 650,
+      "median_price": 899.21
+    },
+    {
+      "category_display": "Video Games",
+      "brand": "Nintendo",
+      "count": 594,
+      "median_price": 881.15
+    },
+    {
+      "category_display": "Video Games",
+      "brand": "Microsoft",
+      "count": 594,
+      "median_price": 879.62
     },
     {
       "category_display": "Video Games",
       "brand": "Limited Run Games",
-      "count": 572,
-      "median_price": 831.31
+      "count": 574,
+      "median_price": 866.24
+    },
+    {
+      "category_display": "Vintage Clothing",
+      "brand": "Polo Ralph Lauren",
+      "count": 466,
+      "median_price": 583.16
     },
     {
       "category_display": "Vintage Clothing",
       "brand": "Band Tee",
       "count": 440,
-      "median_price": 560.24
+      "median_price": 563.96
     },
     {
       "category_display": "Vintage Clothing",
       "brand": "Supreme",
-      "count": 441,
-      "median_price": 553.93
+      "count": 438,
+      "median_price": 559.77
     },
     {
       "category_display": "Vintage Clothing",
-      "brand": "St\u00fcssy",
-      "count": 416,
-      "median_price": 547.01
+      "brand": "Tommy Hilfiger",
+      "count": 433,
+      "median_price": 551.65
     },
     {
       "category_display": "Vintage Clothing",
-      "brand": "Vintage Nike",
-      "count": 419,
-      "median_price": 546.75
-    },
-    {
-      "category_display": "Vintage Clothing",
-      "brand": "Carhartt WIP",
-      "count": 462,
-      "median_price": 545.48
-    },
-    {
-      "category_display": "Watches",
-      "brand": "Rolex",
-      "count": 503,
-      "median_price": 48568.15
+      "brand": "Vintage Levi's",
+      "count": 413,
+      "median_price": 544.48
     },
     {
       "category_display": "Watches",
       "brand": "Patek Philippe",
-      "count": 509,
-      "median_price": 44345.82
+      "count": 523,
+      "median_price": 45187.05
+    },
+    {
+      "category_display": "Watches",
+      "brand": "Omega",
+      "count": 540,
+      "median_price": 45121.99
+    },
+    {
+      "category_display": "Watches",
+      "brand": "TAG Heuer",
+      "count": 495,
+      "median_price": 45043.52
     },
     {
       "category_display": "Watches",
       "brand": "Seiko",
-      "count": 523,
-      "median_price": 43898.11
+      "count": 488,
+      "median_price": 44791.38
     },
     {
       "category_display": "Watches",
       "brand": "AP",
-      "count": 505,
-      "median_price": 43383.4
-    },
-    {
-      "category_display": "Watches",
-      "brand": "Grand Seiko",
-      "count": 509,
-      "median_price": 43216.65
+      "count": 472,
+      "median_price": 44349.95
     }
   ],
   "daily_vol": [
     {
-      "date": "2026-11-03",
+      "date": "2026-11-11",
       "source_display": "Amazon",
-      "count": 27
+      "count": 40
     },
     {
-      "date": "2026-11-03",
+      "date": "2026-11-11",
       "source_display": "eBay",
-      "count": 25
+      "count": 58
     },
     {
-      "date": "2026-11-03",
+      "date": "2026-11-11",
       "source_display": "Facebook Marketplace",
-      "count": 20
+      "count": 39
     },
     {
-      "date": "2026-11-03",
+      "date": "2026-11-11",
       "source_display": "GOAT",
       "count": 30
     },
     {
-      "date": "2026-11-03",
+      "date": "2026-11-11",
       "source_display": "Mercari",
-      "count": 35
-    },
-    {
-      "date": "2026-11-03",
-      "source_display": "StockX",
-      "count": 29
-    },
-    {
-      "date": "2026-11-04",
-      "source_display": "Amazon",
-      "count": 54
-    },
-    {
-      "date": "2026-11-04",
-      "source_display": "eBay",
-      "count": 73
-    },
-    {
-      "date": "2026-11-04",
-      "source_display": "Facebook Marketplace",
-      "count": 58
-    },
-    {
-      "date": "2026-11-04",
-      "source_display": "GOAT",
-      "count": 60
-    },
-    {
-      "date": "2026-11-04",
-      "source_display": "Mercari",
-      "count": 81
-    },
-    {
-      "date": "2026-11-04",
-      "source_display": "StockX",
-      "count": 70
-    },
-    {
-      "date": "2026-11-05",
-      "source_display": "Amazon",
-      "count": 67
-    },
-    {
-      "date": "2026-11-05",
-      "source_display": "eBay",
-      "count": 71
-    },
-    {
-      "date": "2026-11-05",
-      "source_display": "Facebook Marketplace",
-      "count": 72
-    },
-    {
-      "date": "2026-11-05",
-      "source_display": "GOAT",
-      "count": 68
-    },
-    {
-      "date": "2026-11-05",
-      "source_display": "Mercari",
-      "count": 87
-    },
-    {
-      "date": "2026-11-05",
-      "source_display": "StockX",
-      "count": 70
-    },
-    {
-      "date": "2026-11-06",
-      "source_display": "Amazon",
-      "count": 66
-    },
-    {
-      "date": "2026-11-06",
-      "source_display": "eBay",
-      "count": 81
-    },
-    {
-      "date": "2026-11-06",
-      "source_display": "Facebook Marketplace",
-      "count": 75
-    },
-    {
-      "date": "2026-11-06",
-      "source_display": "GOAT",
-      "count": 65
-    },
-    {
-      "date": "2026-11-06",
-      "source_display": "Mercari",
-      "count": 84
-    },
-    {
-      "date": "2026-11-06",
-      "source_display": "StockX",
-      "count": 86
-    },
-    {
-      "date": "2026-11-07",
-      "source_display": "Amazon",
-      "count": 51
-    },
-    {
-      "date": "2026-11-07",
-      "source_display": "eBay",
-      "count": 58
-    },
-    {
-      "date": "2026-11-07",
-      "source_display": "Facebook Marketplace",
-      "count": 37
-    },
-    {
-      "date": "2026-11-07",
-      "source_display": "GOAT",
-      "count": 39
-    },
-    {
-      "date": "2026-11-07",
-      "source_display": "Mercari",
-      "count": 70
-    },
-    {
-      "date": "2026-11-07",
-      "source_display": "StockX",
       "count": 55
     },
     {
-      "date": "2026-11-08",
-      "source_display": "Amazon",
-      "count": 81
-    },
-    {
-      "date": "2026-11-08",
-      "source_display": "eBay",
-      "count": 87
-    },
-    {
-      "date": "2026-11-08",
-      "source_display": "Facebook Marketplace",
-      "count": 81
-    },
-    {
-      "date": "2026-11-08",
-      "source_display": "GOAT",
-      "count": 60
-    },
-    {
-      "date": "2026-11-08",
-      "source_display": "Mercari",
-      "count": 91
-    },
-    {
-      "date": "2026-11-08",
+      "date": "2026-11-11",
       "source_display": "StockX",
-      "count": 86
+      "count": 37
     },
     {
-      "date": "2026-11-09",
+      "date": "2026-11-12",
       "source_display": "Amazon",
-      "count": 58
+      "count": 70
     },
     {
-      "date": "2026-11-09",
+      "date": "2026-11-12",
       "source_display": "eBay",
-      "count": 72
+      "count": 71
     },
     {
-      "date": "2026-11-09",
-      "source_display": "Facebook Marketplace",
-      "count": 59
-    },
-    {
-      "date": "2026-11-09",
-      "source_display": "GOAT",
-      "count": 64
-    },
-    {
-      "date": "2026-11-09",
-      "source_display": "Mercari",
-      "count": 68
-    },
-    {
-      "date": "2026-11-09",
-      "source_display": "StockX",
-      "count": 68
-    },
-    {
-      "date": "2026-11-10",
-      "source_display": "Amazon",
-      "count": 54
-    },
-    {
-      "date": "2026-11-10",
-      "source_display": "eBay",
-      "count": 64
-    },
-    {
-      "date": "2026-11-10",
+      "date": "2026-11-12",
       "source_display": "Facebook Marketplace",
       "count": 71
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-11-12",
       "source_display": "GOAT",
-      "count": 76
+      "count": 74
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-11-12",
       "source_display": "Mercari",
-      "count": 63
+      "count": 96
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-11-12",
+      "source_display": "StockX",
+      "count": 78
+    },
+    {
+      "date": "2026-11-13",
+      "source_display": "Amazon",
+      "count": 34
+    },
+    {
+      "date": "2026-11-13",
+      "source_display": "eBay",
+      "count": 60
+    },
+    {
+      "date": "2026-11-13",
+      "source_display": "Facebook Marketplace",
+      "count": 59
+    },
+    {
+      "date": "2026-11-13",
+      "source_display": "GOAT",
+      "count": 33
+    },
+    {
+      "date": "2026-11-13",
+      "source_display": "Mercari",
+      "count": 66
+    },
+    {
+      "date": "2026-11-13",
+      "source_display": "StockX",
+      "count": 58
+    },
+    {
+      "date": "2026-11-14",
+      "source_display": "Amazon",
+      "count": 70
+    },
+    {
+      "date": "2026-11-14",
+      "source_display": "eBay",
+      "count": 86
+    },
+    {
+      "date": "2026-11-14",
+      "source_display": "Facebook Marketplace",
+      "count": 90
+    },
+    {
+      "date": "2026-11-14",
+      "source_display": "GOAT",
+      "count": 75
+    },
+    {
+      "date": "2026-11-14",
+      "source_display": "Mercari",
+      "count": 80
+    },
+    {
+      "date": "2026-11-14",
       "source_display": "StockX",
       "count": 73
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-11-15",
       "source_display": "Amazon",
-      "count": 51
-    },
-    {
-      "date": "2026-11-11",
-      "source_display": "eBay",
-      "count": 85
-    },
-    {
-      "date": "2026-11-11",
-      "source_display": "Facebook Marketplace",
-      "count": 76
-    },
-    {
-      "date": "2026-11-11",
-      "source_display": "GOAT",
-      "count": 63
-    },
-    {
-      "date": "2026-11-11",
-      "source_display": "Mercari",
-      "count": 74
-    },
-    {
-      "date": "2026-11-11",
-      "source_display": "StockX",
-      "count": 66
-    },
-    {
-      "date": "2026-11-12",
-      "source_display": "Amazon",
-      "count": 48
-    },
-    {
-      "date": "2026-11-12",
-      "source_display": "eBay",
-      "count": 67
-    },
-    {
-      "date": "2026-11-12",
-      "source_display": "Facebook Marketplace",
-      "count": 67
-    },
-    {
-      "date": "2026-11-12",
-      "source_display": "GOAT",
-      "count": 72
-    },
-    {
-      "date": "2026-11-12",
-      "source_display": "Mercari",
-      "count": 85
-    },
-    {
-      "date": "2026-11-12",
-      "source_display": "StockX",
-      "count": 62
-    },
-    {
-      "date": "2026-11-13",
-      "source_display": "Amazon",
-      "count": 49
-    },
-    {
-      "date": "2026-11-13",
-      "source_display": "eBay",
       "count": 61
     },
     {
-      "date": "2026-11-13",
-      "source_display": "Facebook Marketplace",
-      "count": 56
-    },
-    {
-      "date": "2026-11-13",
-      "source_display": "GOAT",
-      "count": 63
-    },
-    {
-      "date": "2026-11-13",
-      "source_display": "Mercari",
-      "count": 68
-    },
-    {
-      "date": "2026-11-13",
-      "source_display": "StockX",
-      "count": 64
-    },
-    {
-      "date": "2026-11-14",
-      "source_display": "Amazon",
-      "count": 32
-    },
-    {
-      "date": "2026-11-14",
+      "date": "2026-11-15",
       "source_display": "eBay",
-      "count": 76
-    },
-    {
-      "date": "2026-11-14",
-      "source_display": "Facebook Marketplace",
       "count": 79
     },
     {
-      "date": "2026-11-14",
-      "source_display": "GOAT",
-      "count": 62
+      "date": "2026-11-15",
+      "source_display": "Facebook Marketplace",
+      "count": 76
     },
     {
-      "date": "2026-11-14",
+      "date": "2026-11-15",
+      "source_display": "GOAT",
+      "count": 69
+    },
+    {
+      "date": "2026-11-15",
+      "source_display": "Mercari",
+      "count": 78
+    },
+    {
+      "date": "2026-11-15",
+      "source_display": "StockX",
+      "count": 78
+    },
+    {
+      "date": "2026-11-16",
+      "source_display": "Amazon",
+      "count": 59
+    },
+    {
+      "date": "2026-11-16",
+      "source_display": "eBay",
+      "count": 90
+    },
+    {
+      "date": "2026-11-16",
+      "source_display": "Facebook Marketplace",
+      "count": 83
+    },
+    {
+      "date": "2026-11-16",
+      "source_display": "GOAT",
+      "count": 71
+    },
+    {
+      "date": "2026-11-16",
+      "source_display": "Mercari",
+      "count": 95
+    },
+    {
+      "date": "2026-11-16",
+      "source_display": "StockX",
+      "count": 70
+    },
+    {
+      "date": "2026-11-17",
+      "source_display": "Amazon",
+      "count": 67
+    },
+    {
+      "date": "2026-11-17",
+      "source_display": "eBay",
+      "count": 74
+    },
+    {
+      "date": "2026-11-17",
+      "source_display": "Facebook Marketplace",
+      "count": 84
+    },
+    {
+      "date": "2026-11-17",
+      "source_display": "GOAT",
+      "count": 67
+    },
+    {
+      "date": "2026-11-17",
       "source_display": "Mercari",
       "count": 86
     },
     {
-      "date": "2026-11-14",
+      "date": "2026-11-17",
       "source_display": "StockX",
       "count": 71
     },
     {
-      "date": "2026-11-15",
+      "date": "2026-11-18",
       "source_display": "Amazon",
-      "count": 49
-    },
-    {
-      "date": "2026-11-15",
-      "source_display": "eBay",
-      "count": 64
-    },
-    {
-      "date": "2026-11-15",
-      "source_display": "Facebook Marketplace",
       "count": 59
     },
     {
-      "date": "2026-11-15",
+      "date": "2026-11-18",
+      "source_display": "eBay",
+      "count": 99
+    },
+    {
+      "date": "2026-11-18",
+      "source_display": "Facebook Marketplace",
+      "count": 76
+    },
+    {
+      "date": "2026-11-18",
       "source_display": "GOAT",
+      "count": 61
+    },
+    {
+      "date": "2026-11-18",
+      "source_display": "Mercari",
+      "count": 87
+    },
+    {
+      "date": "2026-11-18",
+      "source_display": "StockX",
+      "count": 70
+    },
+    {
+      "date": "2026-11-19",
+      "source_display": "Amazon",
+      "count": 63
+    },
+    {
+      "date": "2026-11-19",
+      "source_display": "eBay",
+      "count": 67
+    },
+    {
+      "date": "2026-11-19",
+      "source_display": "Facebook Marketplace",
+      "count": 65
+    },
+    {
+      "date": "2026-11-19",
+      "source_display": "GOAT",
+      "count": 73
+    },
+    {
+      "date": "2026-11-19",
+      "source_display": "Mercari",
+      "count": 95
+    },
+    {
+      "date": "2026-11-19",
+      "source_display": "StockX",
+      "count": 61
+    },
+    {
+      "date": "2026-11-20",
+      "source_display": "Amazon",
+      "count": 40
+    },
+    {
+      "date": "2026-11-20",
+      "source_display": "eBay",
+      "count": 73
+    },
+    {
+      "date": "2026-11-20",
+      "source_display": "Facebook Marketplace",
       "count": 56
     },
     {
-      "date": "2026-11-15",
+      "date": "2026-11-20",
+      "source_display": "GOAT",
+      "count": 58
+    },
+    {
+      "date": "2026-11-20",
       "source_display": "Mercari",
+      "count": 69
+    },
+    {
+      "date": "2026-11-20",
+      "source_display": "StockX",
+      "count": 49
+    },
+    {
+      "date": "2026-11-21",
+      "source_display": "Amazon",
+      "count": 58
+    },
+    {
+      "date": "2026-11-21",
+      "source_display": "eBay",
+      "count": 79
+    },
+    {
+      "date": "2026-11-21",
+      "source_display": "Facebook Marketplace",
+      "count": 83
+    },
+    {
+      "date": "2026-11-21",
+      "source_display": "GOAT",
       "count": 66
     },
     {
-      "date": "2026-11-15",
+      "date": "2026-11-21",
+      "source_display": "Mercari",
+      "count": 77
+    },
+    {
+      "date": "2026-11-21",
       "source_display": "StockX",
+      "count": 66
+    },
+    {
+      "date": "2026-11-22",
+      "source_display": "Amazon",
+      "count": 63
+    },
+    {
+      "date": "2026-11-22",
+      "source_display": "eBay",
+      "count": 73
+    },
+    {
+      "date": "2026-11-22",
+      "source_display": "Facebook Marketplace",
+      "count": 87
+    },
+    {
+      "date": "2026-11-22",
+      "source_display": "GOAT",
       "count": 71
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-11-22",
+      "source_display": "Mercari",
+      "count": 107
+    },
+    {
+      "date": "2026-11-22",
+      "source_display": "StockX",
+      "count": 77
+    },
+    {
+      "date": "2026-12-23",
       "source_display": "Amazon",
+      "count": 5
+    },
+    {
+      "date": "2026-12-23",
+      "source_display": "eBay",
       "count": 1
     },
     {
-      "date": "2026-12-16",
-      "source_display": "Facebook Marketplace",
-      "count": 4
-    },
-    {
-      "date": "2026-12-16",
+      "date": "2026-12-23",
       "source_display": "GOAT",
-      "count": 3
+      "count": 1
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-23",
       "source_display": "Mercari",
-      "count": 2
-    },
-    {
-      "date": "2026-12-16",
-      "source_display": "StockX",
-      "count": 2
+      "count": 4
     }
   ],
   "anomalies": [
     {
-      "title": "Sega PS5 Console \u2014 New",
-      "category_display": "Video Games",
+      "title": "Hot Wheels Funko Exclusive Chase \u2014 Like New",
+      "category_display": "Collectibles",
       "source_display": "StockX",
-      "price": 5736.96,
-      "cat_median": 850.69,
-      "price_ratio": 6.74,
-      "condition": "new"
-    },
-    {
-      "title": "Atari Nintendo Switch OLED \u2014 New",
-      "category_display": "Video Games",
-      "source_display": "StockX",
-      "price": 5576.86,
-      "cat_median": 850.69,
-      "price_ratio": 6.56,
-      "condition": "new"
-    },
-    {
-      "title": "Vintage Supreme 501 Denim Jeans Size S",
-      "category_display": "Vintage Clothing",
-      "source_display": "eBay",
-      "price": 3510.63,
-      "cat_median": 543.04,
-      "price_ratio": 6.46,
+      "price": 36093.69,
+      "cat_median": 5323.52,
+      "price_ratio": 6.78,
       "condition": "like_new"
     },
     {
-      "title": "NBA Topps Rookie Card PSA 10 \u2014 Good",
+      "title": "Magic: The Gathering Charizard Base Set \u2014 Good",
       "category_display": "Trading Cards",
       "source_display": "Amazon",
-      "price": 13884.5,
-      "cat_median": 2197.03,
-      "price_ratio": 6.32,
+      "price": 14910.75,
+      "cat_median": 2269.77,
+      "price_ratio": 6.57,
       "condition": "good"
     },
     {
-      "title": "Limited Run Games Zelda Tears of the Kingdom \u2014 Good",
-      "category_display": "Video Games",
+      "title": "Bottega Veneta 16 Bag Small \u2014 Like New",
+      "category_display": "Handbags",
       "source_display": "StockX",
-      "price": 5258.71,
-      "cat_median": 850.69,
-      "price_ratio": 6.18,
-      "condition": "good"
-    },
-    {
-      "title": "Magic: The Gathering Rookie Card PSA 10 \u2014 Like New",
-      "category_display": "Trading Cards",
-      "source_display": "eBay",
-      "price": 13526.05,
-      "cat_median": 2197.03,
-      "price_ratio": 6.16,
+      "price": 145623.53,
+      "cat_median": 22834.27,
+      "price_ratio": 6.38,
       "condition": "like_new"
     },
     {
-      "title": "NBA Topps Booster Box Sealed \u2014 New",
-      "category_display": "Trading Cards",
-      "source_display": "StockX",
-      "price": 13129.27,
-      "cat_median": 2197.03,
-      "price_ratio": 5.98,
+      "title": "Atari Zelda Tears of the Kingdom \u2014 New",
+      "category_display": "Video Games",
+      "source_display": "GOAT",
+      "price": 5502.15,
+      "cat_median": 880.38,
+      "price_ratio": 6.25,
       "condition": "new"
     },
     {
-      "title": "TAG Heuer Submariner Date \u2014 Good",
-      "category_display": "Watches",
-      "source_display": "StockX",
-      "price": 258230.83,
-      "cat_median": 43578.46,
-      "price_ratio": 5.93,
-      "condition": "good"
-    },
-    {
-      "title": "Limited Run Games Zelda Tears of the Kingdom \u2014 Like New",
-      "category_display": "Video Games",
+      "title": "Restoration Hardware Barcelona Chair \u2014 Poor",
+      "category_display": "Furniture",
       "source_display": "Amazon",
-      "price": 5005.02,
-      "cat_median": 850.69,
-      "price_ratio": 5.88,
-      "condition": "like_new"
+      "price": 23320.64,
+      "cat_median": 3739.53,
+      "price_ratio": 6.24,
+      "condition": "poor"
     },
     {
-      "title": "Magic: The Gathering 1st Edition \u2014 Fair",
+      "title": "Dragon Ball Z Holographic Rare \u2014 New",
       "category_display": "Trading Cards",
-      "source_display": "eBay",
-      "price": 12919.26,
-      "cat_median": 2197.03,
-      "price_ratio": 5.88,
+      "source_display": "StockX",
+      "price": 14149.48,
+      "cat_median": 2269.77,
+      "price_ratio": 6.23,
+      "condition": "new"
+    },
+    {
+      "title": "One Piece Booster Box Sealed \u2014 Fair",
+      "category_display": "Trading Cards",
+      "source_display": "GOAT",
+      "price": 13820.51,
+      "cat_median": 2269.77,
+      "price_ratio": 6.09,
       "condition": "fair"
     },
     {
-      "title": "KAWS Hot Wheels Redline \u2014 New",
+      "title": "LEGO KAWS Companion BFF \u2014 Good",
       "category_display": "Collectibles",
       "source_display": "Amazon",
-      "price": 31203.22,
-      "cat_median": 5348.12,
-      "price_ratio": 5.83,
+      "price": 32279.72,
+      "cat_median": 5323.52,
+      "price_ratio": 6.06,
+      "condition": "good"
+    },
+    {
+      "title": "Pokemon Limited Collector Edition \u2014 Good",
+      "category_display": "Trading Cards",
+      "source_display": "GOAT",
+      "price": 13537.89,
+      "cat_median": 2269.77,
+      "price_ratio": 5.96,
+      "condition": "good"
+    },
+    {
+      "title": "Herm\u00e8s Cassette Intrecciato \u2014 Good",
+      "category_display": "Handbags",
+      "source_display": "StockX",
+      "price": 135915.83,
+      "cat_median": 22834.27,
+      "price_ratio": 5.95,
+      "condition": "good"
+    },
+    {
+      "title": "West Elm Eames Lounge Chair \u2014 New",
+      "category_display": "Furniture",
+      "source_display": "StockX",
+      "price": 22017.65,
+      "cat_median": 3739.53,
+      "price_ratio": 5.89,
       "condition": "new"
     },
     {
-      "title": "Apple OLED C3 TV \u2014 Good",
-      "category_display": "Electronics",
+      "title": "CB2 Mid-Century Dresser \u2014 Fair",
+      "category_display": "Furniture",
+      "source_display": "GOAT",
+      "price": 21779.23,
+      "cat_median": 3739.53,
+      "price_ratio": 5.82,
+      "condition": "fair"
+    },
+    {
+      "title": "Omega SARB033 \u2014 Like New",
+      "category_display": "Watches",
       "source_display": "StockX",
-      "price": 6391.73,
-      "cat_median": 1099.75,
+      "price": 257177.43,
+      "cat_median": 44184.54,
+      "price_ratio": 5.82,
+      "condition": "like_new"
+    },
+    {
+      "title": "Funko Pop Mickey Mouse Original \u2014 Good",
+      "category_display": "Collectibles",
+      "source_display": "Mercari",
+      "price": 30953.34,
+      "cat_median": 5323.52,
       "price_ratio": 5.81,
       "condition": "good"
     },
     {
-      "title": "Atari Chrono Trigger SNES \u2014 Good",
-      "category_display": "Video Games",
-      "source_display": "StockX",
-      "price": 4928.6,
-      "cat_median": 850.69,
-      "price_ratio": 5.79,
-      "condition": "good"
-    },
-    {
-      "title": "Herman Miller Aeron Chair \u2014 Good",
-      "category_display": "Furniture",
-      "source_display": "eBay",
-      "price": 21469.38,
-      "cat_median": 3735.83,
-      "price_ratio": 5.75,
-      "condition": "good"
-    },
-    {
-      "title": "Hot Wheels Funko Exclusive Chase \u2014 Fair",
-      "category_display": "Collectibles",
-      "source_display": "eBay",
-      "price": 30648.99,
-      "cat_median": 5348.12,
-      "price_ratio": 5.73,
-      "condition": "fair"
-    },
-    {
-      "title": "Omega Nautilus 5711 \u2014 Good",
-      "category_display": "Watches",
-      "source_display": "StockX",
-      "price": 245160.05,
-      "cat_median": 43578.46,
-      "price_ratio": 5.63,
-      "condition": "good"
-    },
-    {
-      "title": "One Piece Rookie Card PSA 10 \u2014 Like New",
-      "category_display": "Trading Cards",
-      "source_display": "Facebook Marketplace",
-      "price": 12325.34,
-      "cat_median": 2197.03,
-      "price_ratio": 5.61,
-      "condition": "like_new"
-    },
-    {
-      "title": "West Elm Barcelona Chair \u2014 Poor",
-      "category_display": "Furniture",
-      "source_display": "Mercari",
-      "price": 20878.57,
-      "cat_median": 3735.83,
-      "price_ratio": 5.59,
-      "condition": "poor"
-    },
-    {
-      "title": "Gucci Classic Flap Medium \u2014 New",
+      "title": "Chanel Birkin 30 \u2014 Like New",
       "category_display": "Handbags",
-      "source_display": "GOAT",
-      "price": 129223.04,
-      "cat_median": 23197.18,
-      "price_ratio": 5.57,
-      "condition": "new"
-    },
-    {
-      "title": "Vintage Tommy Hilfiger Graphic Tee 90s Size XS",
-      "category_display": "Vintage Clothing",
-      "source_display": "eBay",
-      "price": 3000.47,
-      "cat_median": 543.04,
-      "price_ratio": 5.53,
-      "condition": "new"
-    },
-    {
-      "title": "Pokemon Limited Collector Edition \u2014 Poor",
-      "category_display": "Trading Cards",
-      "source_display": "StockX",
-      "price": 12115.23,
-      "cat_median": 2197.03,
-      "price_ratio": 5.51,
-      "condition": "poor"
-    },
-    {
-      "title": "Patek Philippe Speedmaster Moonwatch \u2014 Good",
-      "category_display": "Watches",
-      "source_display": "GOAT",
-      "price": 240040.48,
-      "cat_median": 43578.46,
-      "price_ratio": 5.51,
-      "condition": "good"
-    },
-    {
-      "title": "KAWS Funko Exclusive Chase \u2014 Like New",
-      "category_display": "Collectibles",
-      "source_display": "StockX",
-      "price": 29349.69,
-      "cat_median": 5348.12,
-      "price_ratio": 5.49,
-      "condition": "like_new"
-    },
-    {
-      "title": "NBA Topps Rookie Card PSA 10 \u2014 Poor",
-      "category_display": "Trading Cards",
-      "source_display": "eBay",
-      "price": 11970.94,
-      "cat_median": 2197.03,
-      "price_ratio": 5.45,
-      "condition": "poor"
-    },
-    {
-      "title": "Vintage Carhartt WIP Varsity Jacket Size M",
-      "category_display": "Vintage Clothing",
-      "source_display": "Mercari",
-      "price": 2956.43,
-      "cat_median": 543.04,
-      "price_ratio": 5.44,
-      "condition": "like_new"
-    },
-    {
-      "title": "IKEA Mid-Century Dresser \u2014 New",
-      "category_display": "Furniture",
-      "source_display": "GOAT",
-      "price": 20328.44,
-      "cat_median": 3735.83,
-      "price_ratio": 5.44,
-      "condition": "new"
-    },
-    {
-      "title": "NFL Panini Holographic Rare \u2014 Like New",
-      "category_display": "Trading Cards",
-      "source_display": "Mercari",
-      "price": 11933.82,
-      "cat_median": 2197.03,
-      "price_ratio": 5.43,
-      "condition": "like_new"
-    },
-    {
-      "title": "Sony iPhone 15 Pro \u2014 Good",
-      "category_display": "Electronics",
-      "source_display": "eBay",
-      "price": 5934.43,
-      "cat_median": 1099.75,
-      "price_ratio": 5.4,
-      "condition": "good"
-    },
-    {
-      "title": "Medicom Toy KAWS Companion BFF \u2014 New",
-      "category_display": "Collectibles",
       "source_display": "Amazon",
-      "price": 28849.84,
-      "cat_median": 5348.12,
-      "price_ratio": 5.39,
-      "condition": "new"
-    },
-    {
-      "title": "New Balance 990v5 Size 11 New",
-      "category_display": "Sneakers",
-      "source_display": "StockX",
-      "price": 2035.34,
-      "cat_median": 377.53,
-      "price_ratio": 5.39,
-      "condition": "new"
-    },
-    {
-      "title": "Vintage Polo Ralph Lauren Box Logo Hoodie Size XS",
-      "category_display": "Vintage Clothing",
-      "source_display": "eBay",
-      "price": 2920.0,
-      "cat_median": 543.04,
-      "price_ratio": 5.38,
-      "condition": "new"
-    },
-    {
-      "title": "NBA Topps Rookie Card PSA 10 \u2014 Like New",
-      "category_display": "Trading Cards",
-      "source_display": "Mercari",
-      "price": 11803.05,
-      "cat_median": 2197.03,
-      "price_ratio": 5.37,
+      "price": 132121.18,
+      "cat_median": 22834.27,
+      "price_ratio": 5.79,
       "condition": "like_new"
     },
     {
       "title": "Herm\u00e8s 16 Bag Small \u2014 Good",
       "category_display": "Handbags",
       "source_display": "StockX",
-      "price": 124509.91,
-      "cat_median": 23197.18,
-      "price_ratio": 5.37,
+      "price": 131984.38,
+      "cat_median": 22834.27,
+      "price_ratio": 5.78,
       "condition": "good"
     },
     {
-      "title": "CB2 Mid-Century Dresser \u2014 Fair",
+      "title": "Meta QuietComfort 45 \u2014 Like New",
+      "category_display": "Electronics",
+      "source_display": "StockX",
+      "price": 6422.25,
+      "cat_median": 1112.85,
+      "price_ratio": 5.77,
+      "condition": "like_new"
+    },
+    {
+      "title": "Knoll Sectional Sofa \u2014 Good",
       "category_display": "Furniture",
-      "source_display": "Mercari",
-      "price": 19925.82,
-      "cat_median": 3735.83,
-      "price_ratio": 5.33,
+      "source_display": "GOAT",
+      "price": 21524.39,
+      "cat_median": 3739.53,
+      "price_ratio": 5.76,
+      "condition": "good"
+    },
+    {
+      "title": "Funko Pop Bearbrick 1000% \u2014 Good",
+      "category_display": "Collectibles",
+      "source_display": "Amazon",
+      "price": 30580.36,
+      "cat_median": 5323.52,
+      "price_ratio": 5.74,
+      "condition": "good"
+    },
+    {
+      "title": "Sony Chrono Trigger SNES \u2014 New",
+      "category_display": "Video Games",
+      "source_display": "eBay",
+      "price": 5025.35,
+      "cat_median": 880.38,
+      "price_ratio": 5.71,
+      "condition": "new"
+    },
+    {
+      "title": "Samsung Galaxy S24 Ultra \u2014 Like New",
+      "category_display": "Electronics",
+      "source_display": "eBay",
+      "price": 6349.51,
+      "cat_median": 1112.85,
+      "price_ratio": 5.71,
+      "condition": "like_new"
+    },
+    {
+      "title": "NBA Topps Rookie Card PSA 10 \u2014 New",
+      "category_display": "Trading Cards",
+      "source_display": "GOAT",
+      "price": 12899.23,
+      "cat_median": 2269.77,
+      "price_ratio": 5.68,
+      "condition": "new"
+    },
+    {
+      "title": "Omega Nautilus 5711 \u2014 Like New",
+      "category_display": "Watches",
+      "source_display": "GOAT",
+      "price": 250752.01,
+      "cat_median": 44184.54,
+      "price_ratio": 5.68,
+      "condition": "like_new"
+    },
+    {
+      "title": "Vintage Band Tee Fleece Jacket Size XXL",
+      "category_display": "Vintage Clothing",
+      "source_display": "GOAT",
+      "price": 3099.33,
+      "cat_median": 548.16,
+      "price_ratio": 5.65,
+      "condition": "like_new"
+    },
+    {
+      "title": "Patek Philippe Royal Oak 15500 \u2014 Like New",
+      "category_display": "Watches",
+      "source_display": "GOAT",
+      "price": 248073.86,
+      "cat_median": 44184.54,
+      "price_ratio": 5.61,
+      "condition": "like_new"
+    },
+    {
+      "title": "Vintage Polo Ralph Lauren World Tour Tee Size XL",
+      "category_display": "Vintage Clothing",
+      "source_display": "StockX",
+      "price": 3072.38,
+      "cat_median": 548.16,
+      "price_ratio": 5.6,
+      "condition": "new"
+    },
+    {
+      "title": "KAWS Vintage Action Figure MOC \u2014 Fair",
+      "category_display": "Collectibles",
+      "source_display": "eBay",
+      "price": 29827.23,
+      "cat_median": 5323.52,
+      "price_ratio": 5.6,
       "condition": "fair"
     },
     {
-      "title": "Herm\u00e8s Dionysus GG \u2014 Good",
-      "category_display": "Handbags",
-      "source_display": "GOAT",
-      "price": 122970.5,
-      "cat_median": 23197.18,
-      "price_ratio": 5.3,
-      "condition": "good"
-    },
-    {
-      "title": "Dyson Quest 3 \u2014 Poor",
-      "category_display": "Electronics",
-      "source_display": "Amazon",
-      "price": 5804.04,
-      "cat_median": 1099.75,
-      "price_ratio": 5.28,
-      "condition": "poor"
-    },
-    {
-      "title": "Seiko Speedmaster Moonwatch \u2014 New",
-      "category_display": "Watches",
-      "source_display": "StockX",
-      "price": 229566.49,
-      "cat_median": 43578.46,
-      "price_ratio": 5.27,
-      "condition": "new"
-    },
-    {
-      "title": "Asics Dunk High Pro Size 8.5 New",
-      "category_display": "Sneakers",
-      "source_display": "StockX",
-      "price": 1973.49,
-      "cat_median": 377.53,
-      "price_ratio": 5.23,
-      "condition": "new"
-    },
-    {
-      "title": "West Elm Eames Lounge Chair \u2014 Good",
+      "title": "Knoll Eames Lounge Chair \u2014 Good",
       "category_display": "Furniture",
-      "source_display": "eBay",
-      "price": 19448.13,
-      "cat_median": 3735.83,
-      "price_ratio": 5.21,
+      "source_display": "GOAT",
+      "price": 20666.99,
+      "cat_median": 3739.53,
+      "price_ratio": 5.53,
       "condition": "good"
     },
     {
-      "title": "AP Carrera Chronograph \u2014 Good",
-      "category_display": "Watches",
-      "source_display": "Amazon",
-      "price": 224047.82,
-      "cat_median": 43578.46,
-      "price_ratio": 5.14,
+      "title": "LEGO KAWS Companion BFF \u2014 New",
+      "category_display": "Collectibles",
+      "source_display": "eBay",
+      "price": 29390.91,
+      "cat_median": 5323.52,
+      "price_ratio": 5.52,
+      "condition": "new"
+    },
+    {
+      "title": "Hot Wheels Bearbrick 1000% \u2014 Like New",
+      "category_display": "Collectibles",
+      "source_display": "Mercari",
+      "price": 29232.81,
+      "cat_median": 5323.52,
+      "price_ratio": 5.49,
+      "condition": "like_new"
+    },
+    {
+      "title": "Pokemon 1st Edition \u2014 Fair",
+      "category_display": "Trading Cards",
+      "source_display": "GOAT",
+      "price": 12315.34,
+      "cat_median": 2269.77,
+      "price_ratio": 5.43,
+      "condition": "fair"
+    },
+    {
+      "title": "IKEA Mid-Century Dresser \u2014 New",
+      "category_display": "Furniture",
+      "source_display": "StockX",
+      "price": 20264.3,
+      "cat_median": 3739.53,
+      "price_ratio": 5.42,
+      "condition": "new"
+    },
+    {
+      "title": "LG QuietComfort 45 \u2014 Like New",
+      "category_display": "Electronics",
+      "source_display": "eBay",
+      "price": 6022.33,
+      "cat_median": 1112.85,
+      "price_ratio": 5.41,
+      "condition": "like_new"
+    },
+    {
+      "title": "New Balance Gel-Kayano 14 Size 8 Good",
+      "category_display": "Sneakers",
+      "source_display": "GOAT",
+      "price": 1974.59,
+      "cat_median": 368.27,
+      "price_ratio": 5.36,
       "condition": "good"
+    },
+    {
+      "title": "Olympus X2D 100C \u2014 Good",
+      "category_display": "Cameras & Lenses",
+      "source_display": "StockX",
+      "price": 25531.54,
+      "cat_median": 4782.08,
+      "price_ratio": 5.34,
+      "condition": "good"
+    },
+    {
+      "title": "Leica X2D 100C \u2014 Good",
+      "category_display": "Cameras & Lenses",
+      "source_display": "GOAT",
+      "price": 25460.25,
+      "cat_median": 4782.08,
+      "price_ratio": 5.32,
+      "condition": "good"
+    },
+    {
+      "title": "Dragon Ball Z Graded BGS 9.5 \u2014 New",
+      "category_display": "Trading Cards",
+      "source_display": "Amazon",
+      "price": 12079.72,
+      "cat_median": 2269.77,
+      "price_ratio": 5.32,
+      "condition": "new"
+    },
+    {
+      "title": "KAWS KAWS Companion BFF \u2014 New",
+      "category_display": "Collectibles",
+      "source_display": "Facebook Marketplace",
+      "price": 28310.62,
+      "cat_median": 5323.52,
+      "price_ratio": 5.32,
+      "condition": "new"
+    },
+    {
+      "title": "Magic: The Gathering Black Lotus Alpha \u2014 Like New",
+      "category_display": "Trading Cards",
+      "source_display": "Mercari",
+      "price": 12037.52,
+      "cat_median": 2269.77,
+      "price_ratio": 5.3,
+      "condition": "like_new"
+    },
+    {
+      "title": "Sony Quest 3 \u2014 New",
+      "category_display": "Electronics",
+      "source_display": "eBay",
+      "price": 5899.44,
+      "cat_median": 1112.85,
+      "price_ratio": 5.3,
+      "condition": "new"
     }
   ],
   "src_premium": [
     {
       "source_display": "Amazon",
-      "premium": -16.07
+      "premium": -13.95
     },
     {
       "source_display": "eBay",
-      "premium": -4.43
+      "premium": -4.02
     },
     {
       "source_display": "Facebook Marketplace",
-      "premium": -23.14
+      "premium": -21.75
     },
     {
       "source_display": "GOAT",
-      "premium": 71.54
+      "premium": 67.73
     },
     {
       "source_display": "Mercari",
-      "premium": -1.76
+      "premium": -1.35
     },
     {
       "source_display": "StockX",
-      "premium": 47.47
+      "premium": 55.1
     }
   ],
   "cond": [
     {
       "condition": "fair",
       "category": "Cameras & Lenses",
-      "median_price": 4470.9
+      "median_price": 4975.35
     },
     {
       "condition": "fair",
       "category": "Collectibles",
-      "median_price": 5446.84
+      "median_price": 5064.04
     },
     {
       "condition": "fair",
       "category": "Electronics",
-      "median_price": 1055.59
+      "median_price": 1167.7
     },
     {
       "condition": "fair",
       "category": "Furniture",
-      "median_price": 3760.25
+      "median_price": 3498.65
     },
     {
       "condition": "fair",
       "category": "Handbags",
-      "median_price": 22728.24
+      "median_price": 23305.22
     },
     {
       "condition": "fair",
       "category": "Sneakers",
-      "median_price": 383.46
+      "median_price": 384.96
     },
     {
       "condition": "fair",
       "category": "Trading Cards",
-      "median_price": 2134.85
+      "median_price": 2267.27
     },
     {
       "condition": "fair",
       "category": "Video Games",
-      "median_price": 868.8
+      "median_price": 870.73
     },
     {
       "condition": "fair",
       "category": "Vintage Clothing",
-      "median_price": 543.59
+      "median_price": 526.62
     },
     {
       "condition": "fair",
       "category": "Watches",
-      "median_price": 43247.13
+      "median_price": 46556.56
     },
     {
       "condition": "good",
       "category": "Cameras & Lenses",
-      "median_price": 4796.8
+      "median_price": 4579.88
     },
     {
       "condition": "good",
       "category": "Collectibles",
-      "median_price": 5307.64
+      "median_price": 5353.74
     },
     {
       "condition": "good",
       "category": "Electronics",
-      "median_price": 1060.59
+      "median_price": 1103.07
     },
     {
       "condition": "good",
       "category": "Furniture",
-      "median_price": 3601.7
+      "median_price": 3863.58
     },
     {
       "condition": "good",
       "category": "Handbags",
-      "median_price": 23957.96
+      "median_price": 21740.85
     },
     {
       "condition": "good",
       "category": "Sneakers",
-      "median_price": 383.25
+      "median_price": 365.7
     },
     {
       "condition": "good",
       "category": "Trading Cards",
-      "median_price": 2095.29
+      "median_price": 2223.65
     },
     {
       "condition": "good",
       "category": "Video Games",
-      "median_price": 867.46
+      "median_price": 918.78
     },
     {
       "condition": "good",
       "category": "Vintage Clothing",
-      "median_price": 536.82
+      "median_price": 550.49
     },
     {
       "condition": "good",
       "category": "Watches",
-      "median_price": 44468.18
+      "median_price": 43571.96
     },
     {
       "condition": "like_new",
       "category": "Cameras & Lenses",
-      "median_price": 4825.58
+      "median_price": 4897.84
     },
     {
       "condition": "like_new",
       "category": "Collectibles",
-      "median_price": 5377.76
+      "median_price": 5384.41
     },
     {
       "condition": "like_new",
       "category": "Electronics",
-      "median_price": 1150.01
+      "median_price": 1116.28
     },
     {
       "condition": "like_new",
       "category": "Furniture",
-      "median_price": 3842.13
+      "median_price": 3738.62
     },
     {
       "condition": "like_new",
       "category": "Handbags",
-      "median_price": 22496.38
+      "median_price": 22656.68
     },
     {
       "condition": "like_new",
       "category": "Sneakers",
-      "median_price": 377.25
+      "median_price": 369.43
     },
     {
       "condition": "like_new",
       "category": "Trading Cards",
-      "median_price": 2213.52
+      "median_price": 2255.15
     },
     {
       "condition": "like_new",
       "category": "Video Games",
-      "median_price": 822.59
+      "median_price": 862.58
     },
     {
       "condition": "like_new",
       "category": "Vintage Clothing",
-      "median_price": 549.47
+      "median_price": 550.32
     },
     {
       "condition": "like_new",
       "category": "Watches",
-      "median_price": 42733.75
+      "median_price": 43127.08
     },
     {
       "condition": "new",
       "category": "Cameras & Lenses",
-      "median_price": 4875.98
+      "median_price": 4817.97
     },
     {
       "condition": "new",
       "category": "Collectibles",
-      "median_price": 5116.49
+      "median_price": 5285.42
     },
     {
       "condition": "new",
       "category": "Electronics",
-      "median_price": 1061.45
+      "median_price": 1132.12
     },
     {
       "condition": "new",
       "category": "Furniture",
-      "median_price": 3723.14
+      "median_price": 3679.94
     },
     {
       "condition": "new",
       "category": "Handbags",
-      "median_price": 23244.13
+      "median_price": 24182.35
     },
     {
       "condition": "new",
       "category": "Sneakers",
-      "median_price": 362.46
+      "median_price": 354.13
     },
     {
       "condition": "new",
       "category": "Trading Cards",
-      "median_price": 2304.73
+      "median_price": 2303.95
     },
     {
       "condition": "new",
       "category": "Video Games",
-      "median_price": 892.13
+      "median_price": 835.19
     },
     {
       "condition": "new",
       "category": "Vintage Clothing",
-      "median_price": 549.56
+      "median_price": 558.78
     },
     {
       "condition": "new",
       "category": "Watches",
-      "median_price": 45195.05
+      "median_price": 45221.45
     },
     {
       "condition": "poor",
       "category": "Cameras & Lenses",
-      "median_price": 4912.46
+      "median_price": 4857.28
     },
     {
       "condition": "poor",
       "category": "Collectibles",
-      "median_price": 5819.16
+      "median_price": 5890.83
     },
     {
       "condition": "poor",
       "category": "Electronics",
-      "median_price": 1002.99
+      "median_price": 957.69
     },
     {
       "condition": "poor",
       "category": "Furniture",
-      "median_price": 3856.38
+      "median_price": 3946.24
     },
     {
       "condition": "poor",
       "category": "Handbags",
-      "median_price": 22963.86
+      "median_price": 22163.33
     },
     {
       "condition": "poor",
       "category": "Sneakers",
-      "median_price": 382.61
+      "median_price": 388.9
     },
     {
       "condition": "poor",
       "category": "Trading Cards",
-      "median_price": 2323.57
+      "median_price": 2475.86
     },
     {
       "condition": "poor",
       "category": "Video Games",
-      "median_price": 898.34
+      "median_price": 961.52
     },
     {
       "condition": "poor",
       "category": "Vintage Clothing",
-      "median_price": 496.9
+      "median_price": 537.39
     },
     {
       "condition": "poor",
       "category": "Watches",
-      "median_price": 41795.34
+      "median_price": 40091.2
     }
   ]
 }
