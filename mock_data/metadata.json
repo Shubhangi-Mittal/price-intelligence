@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-23T17:34:05.449023",
-  "total_records": 36367,
+  "generated_at": "2026-11-30T18:35:09.749277",
+  "total_records": 35686,
   "date_range": {
-    "start": "2026-08-25",
-    "end": "2026-11-23"
+    "start": "2026-09-01",
+    "end": "2026-11-30"
   },
   "categories": {
     "sneakers": "Sneakers",
